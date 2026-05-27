@@ -15,7 +15,7 @@
   "author": "Gustavo Cardoso",
   "license": "ISC",
   "devDependencies": {
-    "@wdio/cli": "^8.13.14",
+    "@wdio/cli": "^9.27.2",
     "@wdio/local-runner": "^8.13.13",
     "@wdio/mocha-framework": "^8.13.13",
     "@wdio/spec-reporter": "^8.12.2",
